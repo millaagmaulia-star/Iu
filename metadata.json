@@ -1,0 +1,6 @@
+{
+  "name": "vokal-MIXrsp",
+  "description": "Aplikasi efek vokal real-time ultra-low latency dan live karaoke Android dengan tema Luxury Black & Gold, Smart Preset Pads, dan YouTube Player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
